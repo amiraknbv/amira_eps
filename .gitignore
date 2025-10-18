@@ -1,0 +1,20 @@
+ (cd "$(git rev-parse --show-toplevel)" && git apply --3way <<'EOF' 
+diff --git a/.gitignore b/.gitignore
+new file mode 100644
+index 0000000000000000000000000000000000000000..ce2aca0bcf188389d028566991c1598c4783ea52
+--- /dev/null
++++ b/.gitignore
+@@ -0,0 +1,10 @@
++__pycache__/
++*.py[cod]
++.env
++.venv/
++node_modules/
++dist/
++frontend/node_modules/
++frontend/dist/
++*.log
++.DS_Store
+ 
+EOF
+)
